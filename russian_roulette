@@ -1,0 +1,25 @@
+#banker roulette
+
+import random
+
+
+friends = ["alice", "Bob", "Charlie", "David", "Emanuel"]
+friend1 = friends[0]
+friend2 = friends[1]
+friend3 = friends[2]
+friend4 = friends[3]
+friend5 = friends[-1]
+
+bill_payer = random.randint(0,4)
+
+
+if bill_payer == 1:
+    print(f"it's your turn to pay,{friend1}")
+elif bill_payer == 2 :
+    print(f"it's your turn to pay,{friend2}")
+elif bill_payer == 3:
+    print(f"it's your turn to pay,{friend3}")
+elif bill_payer == 4:
+    print(f"it's your turn to pay,{friend4}")
+elif bill_payer == 5:
+    print(f" it's your turn to pay,{friend5}")
